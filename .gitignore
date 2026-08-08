@@ -1,0 +1,25 @@
+# SQLite history database (auto-created at runtime; contains salted hashes only)
+password_history.db
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor artefacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated
+.DS_Store
+Thumbs.db

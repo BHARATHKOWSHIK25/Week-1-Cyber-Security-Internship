@@ -1,0 +1,6 @@
+# No external dependencies — standard library only.
+# Python 3.10+ required.
+#
+# Standard library modules used:
+#   argparse, getpass, hashlib, math, re, secrets,
+#   sqlite3, string, sys, datetime, pathlib
